@@ -1,0 +1,279 @@
+* {
+	border: none;
+	border-radius: 5px;
+	font-family: "JetBrainsMono Nerd Font";
+	/* font-family: "JetBrains Nerd Font Mono"; */
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	font-weight: bold;
+	font-size: 12px;
+	min-height: 0;
+	transition: all 0.3s ease-in-out;
+	margin-top: -3px;
+	/* border-right: 2px; */
+	/* border-left: 2px; */
+	/* border-top: 0px; */
+	/* border-bottom: 0px; */
+	border-style: solid;
+}
+
+window#waybar {
+	background: rgba(21, 18, 27, 0);
+	color: #00ffff;
+	margin-top: 0px;
+}
+
+tooltip {
+	background: rgba(0, 0,0, 0.2);
+	border-radius: 5px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: rgba(0, 255, 255, 255);
+}
+
+#workspaces button {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	color:  rgba(0, 150, 100, 255);
+	padding: 0px;
+	margin: 0px;
+	border: 0px;
+}
+
+
+#workspaces button.empty {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+	color: #ffbb00;
+}
+
+#workspaces button.active {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	letter-spacing: 0px;
+	margin: 100px;
+	padding: 0px;
+	padding-right: 0px;
+	padding-left: 0px;
+	border: 0px;
+	color: #00ffff;
+}
+
+#workspaces button.focused {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+	/* color: #a6accc; */
+	/* background: #eba0ac; */
+}
+
+#workspaces button.urgent {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+	color: #11111b;
+	background: #a6e3a1;
+}
+
+#workspaces button:hover {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	background: none;
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+	background: rgba(0, 0,0, 0.0);
+	color: #cdd6f4;
+	border-radius: 2px;
+}
+
+#workspaces button.persistent {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+	padding: 0px;
+}
+
+#custom-weather #window,
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#bluetooth,
+#temperature,
+#workspaces,
+#tray,
+#cava,
+#submap,
+
+#submap {
+	background: rgba(0,0,0,0);
+	opacity: 0.8;
+	padding: 0px 10px;
+	margin: 3px 0px;
+	margin-top: 10px;
+	border: 1px solid ;
+}
+#backlight {
+	background: #1e1e2e;
+	opacity: 0.8;
+	padding: 0px 10px;
+	margin: 3px 0px;
+	margin-top: 10px;
+	border: 1px solid #181825;
+}
+#custom-exit {
+	border-radius: 6px;
+	margin-right: 10px;
+	background: rgba(0, 0, 0, 0.4);
+	/* margin-left: 50px; */
+	margin-top: 10px;
+	margin-bottom: 3px;
+	padding-left: 10px;
+	margin-right: 4px;
+	padding-right: 7px;
+	/* padding-right: 5px; */
+	/* padding-top: 5px; */
+	border-right: 1px;
+	border-left: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-style: solid;
+}
+#temperature {
+	background: rgba(0, 0, 0, 0.4);
+	border-radius: 0px 6px 6px 0px;
+	border-left: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-right: 1px;
+	border-style: solid;
+	padding-right: 10px;
+}
+
+#temperature.critical {
+	color: #eba0ac;
+}
+
+
+#tray {
+	border-radius: 6px;
+	margin-right: 4px;
+	background: rgba(0, 0, 0, 0.4);
+	/* margin-left: 5px; */
+	/* margin-top: px; */
+	padding-top: 5px;
+	border-right: 1px;
+	border-left: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-style: solid;
+	color: #00ffff;
+}
+
+#workspaces {
+	transition: none;
+	transition-property: none;
+	transition-duration: 0s;
+	color: #00ffff;
+	background: rgba(0, 0, 0, 0.4);
+	border-radius: 6px;
+	/* margin-top: px; */
+	padding-top: 5px;
+	border-right: 1px;
+	border-left: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-style: solid;
+}
+
+#cpu {
+	/* margin-right: 10px; */
+	border-radius: 6px 0px 0px 6px;
+	padding-right: 10px;
+	padding-left: 10px;
+	margin-top: 10px;
+	margin-bottom: 3px;
+	margin-right: 0px;
+	margin-left: 4px;
+	background: rgba(0, 0, 0, 0.4);
+	border-left: 1px;
+	border-bottom: 1px;
+	border-top: 1px;
+	border-right: 0px;
+	/* border-right: 5px; */
+	border-style: solid;
+}
+#window {
+	color: #eaeb87;
+	border-radius: 10px;
+	margin-left: 60px;
+	margin-right: 60px;
+	border-left: 2px;
+	border-right: 2px;
+}
+
+#clock {
+	color: #00ffff;
+	background: rgba(0, 0, 0, 0.4);
+	border-radius: 6px;
+	margin-left: 4px;
+	margin-right: 4px;
+	border-right: 1px;
+	border-left: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-style: solid;
+}
+
+#network {
+	color: #eaeb87;
+	background: rgba(0, 0, 0, 0.4);
+	border-radius: 6px;
+	border-left: 1px;
+	border-right: 1px;
+	border-top: 1px;
+	border-bottom: 1px;
+	margin-right: 4px;
+	margin-left: 10px;
+	padding-right: 12px;
+	border-style: solid;
+	border-color: #00ffff;
+}
+
+#pulseaudio {
+	color: #00ffff;
+	background: rgba(0, 0, 0, 0.4);
+	border-radius: 6px 0px 0px 6px;
+	border-left: 1px;
+	border-right: 0px;
+	border-top: 1px;
+	border-bottom: 1px;
+	border-style: solid;
+}
+
+#pulseaudio.microphone {
+	color: #00ffff;
+	border-left: 1px;
+	border-right: 1px;
+	border-radius: 0px 6px 6px 0px;
+	margin-right: 4px;
+	border-style: solid;
+}

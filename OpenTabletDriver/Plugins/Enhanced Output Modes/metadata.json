@@ -1,0 +1,13 @@
+{
+  "Name": "Enhanced Output Modes",
+  "Owner": "Gess1t",
+  "Description": "Enhanced Output Modes for OpenTabletDriver (Adds support for Touch Inputs)",
+  "PluginVersion": "1.1.6",
+  "SupportedDriverVersion": "0.6.4.0",
+  "RepositoryUrl": "https://github.com/Mrcubix/OTD.EnhancedOutputMode",
+  "DownloadUrl": "https://github.com/Mrcubix/OTD.EnhancedOutputMode/releases/download/1.1.6-0.6.x/OTD.EnhancedOutputMode-0.6.x.zip",
+  "CompressionFormat": "zip",
+  "SHA256": "091ba3dbadde10a7426ddeff5418715fd318580ee625c93d08913b6ffd95209e",
+  "WikiUrl": "https://github.com/Mrcubix/OTD.EnhancedOutputMode",
+  "LicenseIdentifier": "GPL-3.0-only"
+}

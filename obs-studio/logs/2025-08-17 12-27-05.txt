@@ -1,0 +1,782 @@
+12:27:05.068: Platform: Wayland
+12:27:05.068: CPU Name: AMD Ryzen 5 5600 6-Core Processor
+12:27:05.068: CPU Speed: 3507.758MHz
+12:27:05.068: Physical Cores: 6, Logical Cores: 12
+12:27:05.068: Physical Memory: 15893MB Total, 2025MB Free
+12:27:05.068: Kernel Version: Linux 6.15.7-200.nobara.fc42.x86_64
+12:27:05.068: Distribution: "Nobara Linux" 42
+12:27:05.068: Desktop Environment: Hyprland (Hyprland)
+12:27:05.068: Session Type: wayland
+12:27:05.069: Current Date/Time: 2025-08-17, 12:27:05
+12:27:05.069: Browser Hardware Acceleration: true
+12:27:05.069: Qt Version: 6.9.1 (runtime), 6.9.1 (compiled)
+12:27:05.069: Portable mode: false
+12:27:05.099: OBS 31.1.0 (linux)
+12:27:05.099: ---------------------------------
+12:27:05.101: ---------------------------------
+12:27:05.101: audio settings reset:
+12:27:05.101: 	samples per sec: 48000
+12:27:05.101: 	speakers:        2
+12:27:05.101: 	max buffering:   960 milliseconds
+12:27:05.101: 	buffering type:  dynamically increasing
+12:27:05.105: ---------------------------------
+12:27:05.105: Initializing OpenGL...
+12:27:05.105: Using EGL/Wayland
+12:27:05.143: Initialized EGL 1.5
+12:27:05.158: Loading up OpenGL on adapter AMD AMD Radeon RX 7800 XT (radeonsi, navi32, LLVM 20.1.7, DRM 3.63, 6.15.7-200.nobara.fc42.x86_64)
+12:27:05.158: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 25.1.6, shading language 4.60
+12:27:05.207: ---------------------------------
+12:27:05.207: video settings reset:
+12:27:05.207: 	base resolution:   1680x1050
+12:27:05.207: 	output resolution: 1680x1050
+12:27:05.207: 	downscale filter:  Bicubic
+12:27:05.207: 	fps:               60/1
+12:27:05.207: 	format:            NV12
+12:27:05.207: 	YUV mode:          Rec. 709/Partial
+12:27:05.207: NV12 texture support enabled
+12:27:05.207: P010 texture support not available
+12:27:05.209: Audio monitoring device:
+12:27:05.209: 	name: Default
+12:27:05.209: 	id: default
+12:27:05.211: ---------------------------------
+12:27:05.233: Failed to load 'en-GB' text for module: 'aitum-multistream.so'
+12:27:05.233: [Aitum-Multistream] loaded version 1.0.7
+12:27:05.243: [Aitum Multistream] Loaded configuration file
+12:27:05.261: Failed to load 'en-US' text for module: 'decklink-captions.so'
+12:27:05.274: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+12:27:05.287: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+12:27:05.287: Failed to initialize module 'decklink.so'
+12:27:05.302: Failed to load 'en-GB' text for module: 'distroav.so'
+12:27:05.302: [distroav] obs_module_load: you can haz DistroAV (Version 6.1.1)
+12:27:05.317: [distroav] obs_module_load: NDI library detected ('NDI SDK LINUX 10:39:50 Jun  2 2025 6.2.0.3')
+12:27:05.317: [distroav] NDI Version detected: 6.2.0.3
+12:27:05.317: [distroav] obs_module_load: NDI library initialized successfully
+12:27:05.320: [distroav] plugin loaded successfully (version 6.1.1)
+12:27:05.486: Failed to load 'en-GB' text for module: 'linux-pipewire-audio.so'
+12:27:05.516: [pipewire] Available capture sources:
+12:27:05.516: [pipewire]     - Monitor source
+12:27:05.516: [pipewire]     - Window source
+12:27:05.562: Failed to load 'en-GB' text for module: 'linux-vkcapture.so'
+12:27:05.562: [linux-vkcapture] plugin loaded successfully (version 1.5.1)
+12:27:05.576: Failed to load 'en-GB' text for module: 'media-playlist-source.so'
+12:27:05.576: [media-playlist-source] plugin loaded successfully (version 0.1.3)
+12:27:05.780: Failed to load 'en-GB' text for module: 'obs-backgroundremoval.so'
+12:27:05.780: [obs-backgroundremoval] Plugin loaded successfully (version 1.1.13)
+12:27:05.780: [obs-backgroundremoval] Failed to open config file /home/cyb3rkun/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+12:27:05.780: [obs-backgroundremoval] Failed to open config file /home/cyb3rkun/.config/obs-studio/plugin_config/obs-backgroundremoval/config.ini
+12:27:06.094: [linux-vkcapture] Client 1 connected (pid=134697)
+12:27:06.211: [obs-backgroundremoval] Latest release is 
+12:27:06.283: [obs-browser]: Version 2.25.2
+12:27:06.283: [obs-browser]: CEF Version 137.0.7151.103 (runtime), 137.0.17+gf354b0e+chromium-137.0.7151.103 (compiled)
+12:27:06.456: VAAPI: API version 1.22
+12:27:06.457: FFmpeg VAAPI H264 encoding supported
+12:27:06.460: FFmpeg VAAPI AV1 encoding supported
+12:27:06.464: FFmpeg VAAPI HEVC encoding supported
+12:27:06.517: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+12:27:06.517: 
+12:27:06.517: NVENC not supported
+12:27:06.517: Failed to initialize module 'obs-nvenc.so'
+12:27:06.660: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.2 | RPC Version: 1)
+12:27:06.660: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.9.1 | Qt version (run-time): 6.9.1
+12:27:06.660: [obs-websocket] [obs_module_load] Linked ASIO Version: 103002
+12:27:06.660: DEPRECATION: obs_frontend_get_global_config is deprecated. Read from global or user configuration explicitly instead.
+12:27:06.664: [obs-websocket] [obs_module_load] Module loaded.
+12:27:06.715: Failed to load 'en-GB' text for module: 'source-record.so'
+12:27:06.715: [Source Record] loaded version 0.4.5
+12:27:06.748: Failed to load 'en-GB' text for module: 'vertical-canvas.so'
+12:27:06.749: [Vertical Canvas] loaded version 1.5.2
+12:27:06.749: ---------------------------------
+12:27:06.749:   Loaded Modules:
+12:27:06.749:     vertical-canvas.so
+12:27:06.749:     text-freetype2.so
+12:27:06.749:     source-record.so
+12:27:06.749:     rtmp-services.so
+12:27:06.749:     obs-x264.so
+12:27:06.749:     obs-websocket.so
+12:27:06.749:     obs-webrtc.so
+12:27:06.749:     obs-vst.so
+12:27:06.749:     obs-transitions.so
+12:27:06.749:     obs-qsv11.so
+12:27:06.749:     obs-outputs.so
+12:27:06.749:     obs-libfdk.so
+12:27:06.749:     obs-filters.so
+12:27:06.749:     obs-ffmpeg.so
+12:27:06.749:     obs-browser.so
+12:27:06.749:     obs-backgroundremoval.so
+12:27:06.749:     media-playlist-source.so
+12:27:06.749:     linux-vkcapture.so
+12:27:06.749:     linux-v4l2.so
+12:27:06.749:     linux-pulseaudio.so
+12:27:06.749:     linux-pipewire.so
+12:27:06.749:     linux-pipewire-audio.so
+12:27:06.749:     linux-jack.so
+12:27:06.749:     linux-capture.so
+12:27:06.749:     linux-alsa.so
+12:27:06.749:     image-source.so
+12:27:06.749:     frontend-tools.so
+12:27:06.749:     distroav.so
+12:27:06.749:     decklink-output-ui.so
+12:27:06.749:     decklink-captions.so
+12:27:06.749:     aitum-multistream.so
+12:27:06.749: ---------------------------------
+12:27:06.749: [Vertical Canvas] Loaded configuration file
+12:27:06.768: QLayout: Attempting to add QLayout "" to CanvasDock "contextContainer", which already has a layout
+12:27:06.774: ---------------------------------
+12:27:06.774: Available Encoders:
+12:27:06.774:   Video Encoders:
+12:27:06.774: 	- ffmpeg_openh264 (OpenH264)
+12:27:06.774: 	- ffmpeg_svt_av1 (SVT-AV1)
+12:27:06.774: 	- ffmpeg_aom_av1 (AOM AV1)
+12:27:06.774: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+12:27:06.774: 	- av1_ffmpeg_vaapi_tex (FFmpeg VAAPI AV1)
+12:27:06.774: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+12:27:06.774: 	- obs_x264 (x264)
+12:27:06.774:   Audio Encoders:
+12:27:06.774: 	- ffmpeg_aac (FFmpeg AAC)
+12:27:06.775: 	- ffmpeg_opus (FFmpeg Opus)
+12:27:06.775: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+12:27:06.775: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+12:27:06.775: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+12:27:06.775: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+12:27:06.775: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+12:27:06.775: 	- libfdk_aac (libfdk AAC)
+12:27:06.775: ==== Startup complete ===============================================
+12:27:06.830: All scene data cleared
+12:27:06.830: ------------------------------------------------
+12:27:06.834: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.2) 15.0.0'
+12:27:06.835: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+12:27:06.835: pulse-input: Started recording from 'alsa_output.pci-0000_0d_00.4.analog-stereo.monitor' (default)
+12:27:06.835: [Loaded global audio device]: 'Desktop Audio'
+12:27:06.839: [pipewire] Created stream 0x55709ac5b930
+12:27:06.840: [pipewire] Created stream 0x55709acaa380
+12:27:06.840: PipeWire initialized
+12:27:06.841: [pipewire] Created stream 0x55709a5efc00
+12:27:06.853: [pipewire] 0x55709a5efc00 streaming from 70
+12:27:06.857: [pipewire] Created app capture sink 148 with 2 channels and position FL,FR
+12:27:06.859: [pipewire] Created app capture sink 159 with 2 channels and position FL,FR
+12:27:06.859: pulse-am: Server name: 'PulseAudio (on PipeWire 1.4.2) 15.0.0'
+12:27:06.860: pulse-am: Audio format: s32le, 48000 Hz, 2 channels
+12:27:06.860: pulse-am: Started Monitoring in 'alsa_output.pci-0000_0d_00.4.analog-stereo'
+12:27:06.862: ext_screencopy_manager_v1 not available
+12:27:06.864: Switched to scene 'Gaming'
+12:27:06.864: ------------------------------------------------
+12:27:06.864: Loaded scenes:
+12:27:06.864: - scene 'Vtubing':
+12:27:06.864: - scene 'Gaming':
+12:27:06.864:     - source: 'Audio Sources' (group)
+12:27:06.864:         - source: 'Comms' (pipewire_audio_application_capture)
+12:27:06.864:         - source: 'GameAudio' (pipewire_audio_application_capture)
+12:27:06.864:         - source: 'Mic' (pipewire_audio_input_capture)
+12:27:06.864:             - monitoring: monitor and output
+12:27:06.864:             - filter: 'Limiter' (limiter_filter)
+12:27:06.864:             - filter: 'Compressor' (compressor_filter)
+12:27:06.864:             - filter: 'Expander' (expander_filter)
+12:27:06.864:             - filter: 'Noise Suppression' (noise_suppress_filter_v2)
+12:27:06.864:             - filter: 'Noise Gate' (noise_gate_filter)
+12:27:06.864:             - filter: 'Gain' (gain_filter)
+12:27:06.864:     - source: 'Video Sources' (group)
+12:27:06.864:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+12:27:06.864:     - source: 'Game Capture' (vkcapture-source)
+12:27:06.864: - scene 'Vertical Scene':
+12:27:06.864: ------------------------------------------------
+12:27:06.887: [pipewire] 0x55709a5efc00 Got format: rate 48000 - channels 1 - format 8
+12:27:06.891: [pipewire] 0x55709ac5b930 Got format: rate 48000 - channels 2 - format 8
+12:27:06.893: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Comms)
+12:27:06.893: 
+12:27:06.895: [pipewire] 0x55709acaa380 Got format: rate 48000 - channels 2 - format 8
+12:27:06.936: adding 42 milliseconds of audio buffering, total audio buffering is now 64 milliseconds (source: Mic)
+12:27:06.936: 
+12:27:06.960: [pipewire] Screencast session created
+12:27:06.991: [linux-vkcapture] Client 2 connected (pid=133006)
+12:27:09.267: [pipewire] Asking for monitor and window
+12:27:09.268: [pipewire] source selected, setting up screencast
+12:27:09.271: [pipewire] Server version: 1.4.2
+12:27:09.272: [pipewire] Library version: 1.4.2
+12:27:09.272: [pipewire] Header version: 1.4.2
+12:27:09.272: [pipewire] Created stream 0x55709af75f30
+12:27:09.272: [pipewire] Stream 0x55709af75f30 state: "connecting" (error: none)
+12:27:09.272: [pipewire] Playing stream 0x55709af75f30
+12:27:09.272: [pipewire] Stream 0x55709af75f30 state: "paused" (error: none)
+12:27:09.334: [pipewire] Negotiated format:
+12:27:09.334: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.335: [pipewire]     Modifier: 0x0
+12:27:09.335: [pipewire]     Size: 1680x1050
+12:27:09.335: [pipewire]     Framerate: 0/1
+12:27:09.335: [pipewire] Negotiated format:
+12:27:09.335: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.335: [pipewire]     Modifier: 0x20000002086bb04
+12:27:09.335: [pipewire]     Size: 1680x1050
+12:27:09.335: [pipewire]     Framerate: 0/1
+12:27:09.336: [pipewire] Stream 0x55709af75f30 state: "streaming" (error: none)
+12:27:09.351: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:09.351: [pipewire] Renegotiating stream
+12:27:09.351: [pipewire] Stream 0x55709af75f30 state: "paused" (error: none)
+12:27:09.351: [pipewire] Negotiated format:
+12:27:09.351: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.351: [pipewire]     Modifier: 0x20000002086bb04
+12:27:09.351: [pipewire]     Size: 1680x1050
+12:27:09.351: [pipewire]     Framerate: 0/1
+12:27:09.352: [pipewire] Negotiated format:
+12:27:09.352: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.352: [pipewire]     Modifier: 0x200000020867b04
+12:27:09.352: [pipewire]     Size: 1680x1050
+12:27:09.352: [pipewire]     Framerate: 0/1
+12:27:09.353: [pipewire] Stream 0x55709af75f30 state: "streaming" (error: none)
+12:27:09.367: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:09.367: [pipewire] Renegotiating stream
+12:27:09.367: [pipewire] Stream 0x55709af75f30 state: "paused" (error: none)
+12:27:09.367: [pipewire] Negotiated format:
+12:27:09.367: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.367: [pipewire]     Modifier: 0x200000020867b04
+12:27:09.367: [pipewire]     Size: 1680x1050
+12:27:09.367: [pipewire]     Framerate: 0/1
+12:27:09.368: [pipewire] Negotiated format:
+12:27:09.368: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.368: [pipewire]     Modifier: 0x200000020837b04
+12:27:09.368: [pipewire]     Size: 1680x1050
+12:27:09.368: [pipewire]     Framerate: 0/1
+12:27:09.369: [pipewire] Stream 0x55709af75f30 state: "streaming" (error: none)
+12:27:09.384: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:09.384: [pipewire] Renegotiating stream
+12:27:09.384: [pipewire] Stream 0x55709af75f30 state: "paused" (error: none)
+12:27:09.384: [pipewire] Negotiated format:
+12:27:09.384: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.384: [pipewire]     Modifier: 0x200000020837b04
+12:27:09.384: [pipewire]     Size: 1680x1050
+12:27:09.384: [pipewire]     Framerate: 0/1
+12:27:09.385: [pipewire] Negotiated format:
+12:27:09.385: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:09.385: [pipewire]     Modifier: 0x200000020801b04
+12:27:09.385: [pipewire]     Size: 1680x1050
+12:27:09.385: [pipewire]     Framerate: 0/1
+12:27:09.386: [pipewire] Stream 0x55709af75f30 state: "streaming" (error: none)
+12:27:18.350: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55709b106cc0 with focusing surface 0x557098a89ec0
+12:27:23.143: pulse-am: Stopped Monitoring in 'alsa_output.pci-0000_0d_00.4.analog-stereo'
+12:27:23.143: pulse-am: Got 761 packets with 779264 frames
+12:27:23.144: User changed audio monitoring for source 'Mic' to: none
+12:27:33.159: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:27:33.159: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:27:33.159: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:27:48.475: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55709b0ce010 with focusing surface 0x557098a89ec0
+12:27:49.467: [pipewire] Stream 0x55709af75f30 state: "paused" (error: none)
+12:27:49.467: [pipewire] Stream 0x55709af75f30 state: "unconnected" (error: none)
+12:27:49.468: PipeWire initialized
+12:27:49.469: [pipewire] Screencast session created
+12:27:52.341: [pipewire] Asking for monitor and window
+12:27:52.343: [pipewire] source selected, setting up screencast
+12:27:52.347: [pipewire] Server version: 1.4.2
+12:27:52.347: [pipewire] Library version: 1.4.2
+12:27:52.347: [pipewire] Header version: 1.4.2
+12:27:52.347: [pipewire] Created stream 0x55709a832d00
+12:27:52.347: [pipewire] Stream 0x55709a832d00 state: "connecting" (error: none)
+12:27:52.347: [pipewire] Playing stream 0x55709a832d00
+12:27:52.348: [pipewire] Stream 0x55709a832d00 state: "paused" (error: none)
+12:27:52.384: [pipewire] Negotiated format:
+12:27:52.384: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:52.384: [pipewire]     Modifier: 0x0
+12:27:52.384: [pipewire]     Size: 1920x1080
+12:27:52.384: [pipewire]     Framerate: 0/1
+12:27:52.384: [pipewire] Negotiated format:
+12:27:52.384: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:52.384: [pipewire]     Modifier: 0x20000002086bb04
+12:27:52.384: [pipewire]     Size: 1920x1080
+12:27:52.384: [pipewire]     Framerate: 0/1
+12:27:52.385: [pipewire] Stream 0x55709a832d00 state: "streaming" (error: none)
+12:27:53.873: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Try to disable surface 0x55709b0ce010 with focusing surface 0x557098a89ec0
+12:27:53.875: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:53.875: [pipewire] Renegotiating stream
+12:27:53.875: [pipewire] Stream 0x55709a832d00 state: "paused" (error: none)
+12:27:53.875: [pipewire] Negotiated format:
+12:27:53.875: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:53.875: [pipewire]     Modifier: 0x20000002086bb04
+12:27:53.875: [pipewire]     Size: 1920x1080
+12:27:53.875: [pipewire]     Framerate: 0/1
+12:27:53.876: [pipewire] Negotiated format:
+12:27:53.876: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:53.876: [pipewire]     Modifier: 0x200000020867b04
+12:27:53.876: [pipewire]     Size: 1920x1080
+12:27:53.876: [pipewire]     Framerate: 0/1
+12:27:53.877: [pipewire] Stream 0x55709a832d00 state: "streaming" (error: none)
+12:27:54.013: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:54.013: [pipewire] Renegotiating stream
+12:27:54.014: [pipewire] Stream 0x55709a832d00 state: "paused" (error: none)
+12:27:54.014: [pipewire] Negotiated format:
+12:27:54.014: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:54.014: [pipewire]     Modifier: 0x200000020867b04
+12:27:54.014: [pipewire]     Size: 1920x1080
+12:27:54.014: [pipewire]     Framerate: 0/1
+12:27:54.015: [pipewire] Negotiated format:
+12:27:54.015: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:54.015: [pipewire]     Modifier: 0x200000020837b04
+12:27:54.015: [pipewire]     Size: 1920x1080
+12:27:54.015: [pipewire]     Framerate: 0/1
+12:27:54.015: [pipewire] Stream 0x55709a832d00 state: "streaming" (error: none)
+12:27:54.023: Cannot create EGLImage: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+12:27:54.023: [pipewire] Renegotiating stream
+12:27:54.023: [pipewire] Stream 0x55709a832d00 state: "paused" (error: none)
+12:27:54.023: [pipewire] Negotiated format:
+12:27:54.023: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:54.023: [pipewire]     Modifier: 0x200000020837b04
+12:27:54.023: [pipewire]     Size: 1920x1080
+12:27:54.023: [pipewire]     Framerate: 0/1
+12:27:54.024: [pipewire] Negotiated format:
+12:27:54.024: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+12:27:54.024: [pipewire]     Modifier: 0x200000020801b04
+12:27:54.024: [pipewire]     Size: 1920x1080
+12:27:54.024: [pipewire]     Framerate: 0/1
+12:27:54.025: [pipewire] Stream 0x55709a832d00 state: "streaming" (error: none)
+12:28:17.292: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.292: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.292: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.309: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.309: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.309: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.326: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.326: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.326: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.342: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.342: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.342: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.359: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.359: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.359: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.376: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.376: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.376: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.409: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.409: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.409: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.426: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.426: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.426: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.442: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.442: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.442: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.459: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.459: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.459: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.476: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.476: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.476: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.492: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.492: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.492: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.509: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.509: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.509: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.542: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.542: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.542: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.559: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.559: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.559: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.576: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.576: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.576: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.592: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.592: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.592: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.609: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.609: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.609: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.642: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.642: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.642: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.659: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.659: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.659: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.692: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.692: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.692: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.726: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.726: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.726: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.742: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.742: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.742: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.759: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.759: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.759: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.776: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.776: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.776: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.792: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.792: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.792: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.809: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.809: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.809: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.826: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.826: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.826: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.859: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.859: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.859: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.876: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.876: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.876: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.892: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.892: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.892: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.909: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.909: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.909: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.926: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.926: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.926: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.942: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.942: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.942: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.959: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.959: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:17.959: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:17.976: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.976: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.976: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:17.992: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:17.992: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:17.992: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.009: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.009: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.009: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.026: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.026: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.026: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.059: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.059: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.059: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.076: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.076: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.076: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.092: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.092: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.092: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.659: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.659: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.659: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.676: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.676: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.676: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.692: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.692: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.692: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.709: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.709: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.709: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.726: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.726: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.726: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.742: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.742: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.742: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.759: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.759: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.759: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.776: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.776: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.776: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.792: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.792: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.792: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.809: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.809: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.809: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.826: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.826: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.826: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.842: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.842: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.842: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.859: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.859: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.859: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.876: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.876: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.876: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.892: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.892: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.892: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.909: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.909: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.909: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.926: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.926: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.926: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.942: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.942: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.942: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:18.976: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.976: [linux-vkcapture]  [0] fd:77 stride:5120 offset:0
+12:28:18.976: [linux-vkcapture]  [1] fd:78 stride:2048 offset:3932160
+12:28:18.992: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:18.992: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:18.992: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:31.781: ---------------------------------
+12:28:31.782: [FFmpeg VAAPI encoder: 'advanced_video_recording'] settings:
+12:28:31.782: 	device:       /dev/dri/by-path/pci-0000:0b:00.0-render
+12:28:31.782: 	rate_control: CBR
+12:28:31.782: 	profile:      0
+12:28:31.782: 	level:        -99
+12:28:31.782: 	qp:           0
+12:28:31.782: 	bitrate:      2500
+12:28:31.782: 	maxrate:      2500
+12:28:31.782: 	keyint:       120
+12:28:31.782: 	width:        1680
+12:28:31.782: 	height:       1050
+12:28:31.782: 	b-frames:     0
+12:28:31.782: 	ffmpeg opts:  
+12:28:31.782: 
+12:28:31.786: libfdk_aac encoder created
+12:28:31.786: libfdk_aac bitrate: 160, channels: 2
+12:28:31.799: ==== Recording Start ===============================================
+12:28:31.799: [ffmpeg muxer: 'adv_file_output'] Writing file '/home/cyb3rkun/Videos/2025-08-17 12-28-31.mkv'...
+12:28:31.806: ==== Replay Buffer Start ===========================================
+12:28:31.806: NV12 texture support enabled
+12:28:31.806: P010 texture support not available
+12:28:31.812: ---------------------------------
+12:28:31.812: [FFmpeg VAAPI encoder: 'vertical_canvas_record_video_encoder'] settings:
+12:28:31.812: 	device:       /dev/dri/by-path/pci-0000:0b:00.0-render
+12:28:31.812: 	rate_control: CBR
+12:28:31.812: 	profile:      0
+12:28:31.812: 	level:        -99
+12:28:31.812: 	qp:           0
+12:28:31.812: 	bitrate:      2500
+12:28:31.812: 	maxrate:      2500
+12:28:31.812: 	keyint:       120
+12:28:31.812: 	width:        1080
+12:28:31.812: 	height:       1920
+12:28:31.812: 	b-frames:     0
+12:28:31.812: 	ffmpeg opts:  
+12:28:31.812: 
+12:28:31.817: libfdk_aac encoder created
+12:28:31.817: libfdk_aac bitrate: 160, channels: 2
+12:28:31.949: Output 'Replay Buffer': stopping
+12:28:31.949: Output 'Replay Buffer': Total frames output: 2
+12:28:31.949: Output 'Replay Buffer': Total drawn frames: 9
+12:28:31.950: ==== Replay Buffer Stop ============================================
+12:28:56.242: [linux-vkcapture] Creating texture from dmabuf 250x35 modifier:144115188621556484
+12:28:56.242: [linux-vkcapture]  [0] fd:151 stride:1024 offset:0
+12:28:56.242: [linux-vkcapture]  [1] fd:152 stride:1024 offset:131072
+12:28:56.842: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:56.842: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:56.842: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:28:57.592: [linux-vkcapture] Creating texture from dmabuf 246x170 modifier:144115188621556484
+12:28:57.592: [linux-vkcapture]  [0] fd:151 stride:1024 offset:0
+12:28:57.592: [linux-vkcapture]  [1] fd:152 stride:1024 offset:262144
+12:28:59.892: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:28:59.892: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:28:59.892: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:00.559: [linux-vkcapture] Creating texture from dmabuf 220x197 modifier:144115188621556484
+12:29:00.559: [linux-vkcapture]  [0] fd:151 stride:1024 offset:0
+12:29:00.559: [linux-vkcapture]  [1] fd:152 stride:1024 offset:262144
+12:29:01.242: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:01.242: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:01.242: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:01.709: [linux-vkcapture] Creating texture from dmabuf 222x143 modifier:144115188621556484
+12:29:01.709: [linux-vkcapture]  [0] fd:151 stride:1024 offset:0
+12:29:01.709: [linux-vkcapture]  [1] fd:152 stride:1024 offset:262144
+12:29:02.392: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:02.392: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:02.392: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:13.898: [ffmpeg muxer: 'adv_file_output'] Output of file '/home/cyb3rkun/Videos/2025-08-17 12-28-31.mkv' stopped
+12:29:13.898: Output 'adv_file_output': stopping
+12:29:13.898: Output 'adv_file_output': Total frames output: 2518
+12:29:13.898: Output 'adv_file_output': Total drawn frames: 2526
+12:29:13.898: ==== Recording Stop ================================================
+12:29:13.901: libfdk_aac encoder destroyed
+12:29:14.060: Output 'Vertical Backtrack': stopping
+12:29:14.060: Output 'Vertical Backtrack': Total frames output: 2526
+12:29:14.060: Output 'Vertical Backtrack': Total drawn frames: 2535
+12:29:14.065: libfdk_aac encoder destroyed
+12:29:16.892: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.892: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:16.892: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:16.909: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.909: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:16.909: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:16.926: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.926: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:16.926: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:16.942: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.942: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:16.942: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:16.959: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.959: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:16.959: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:16.976: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.976: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:16.976: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:16.992: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:16.992: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:16.992: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.009: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.009: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.009: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.026: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.026: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.026: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.042: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.042: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.042: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.159: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.159: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.159: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.176: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.176: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.176: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.192: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.192: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.192: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.209: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.209: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.209: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.226: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.226: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.226: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.242: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.242: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.242: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.259: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.259: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.259: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.276: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.276: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.276: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.292: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.292: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.292: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.309: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.309: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.309: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.326: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.326: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.326: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.342: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.342: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.342: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.359: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.359: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.359: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.376: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.376: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.376: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.392: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.392: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.392: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:17.409: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.409: [linux-vkcapture]  [0] fd:147 stride:5120 offset:0
+12:29:17.409: [linux-vkcapture]  [1] fd:148 stride:2048 offset:3932160
+12:29:17.426: [linux-vkcapture] Creating texture from dmabuf 1280x720 modifier:144115188621556484
+12:29:17.426: [linux-vkcapture]  [0] fd:134 stride:5120 offset:0
+12:29:17.426: [linux-vkcapture]  [1] fd:144 stride:2048 offset:3932160
+12:29:19.316: ==== Shutting down ==================================================
+12:29:19.322: [Vertical Canvas] Saved settings
+12:29:19.324: pulse-input: Stopped recording from 'alsa_output.pci-0000_0d_00.4.analog-stereo.monitor'
+12:29:19.324: pulse-input: Got 5298 packets with 6357600 frames
+12:29:19.325: [pipewire] Stream 0x55709a832d00 state: "paused" (error: none)
+12:29:19.325: [pipewire] Stream 0x55709a832d00 state: "unconnected" (error: none)
+12:29:19.327: [linux-vkcapture] destroy
+12:29:19.329: [pipewire] Error id:0 seq:109 res:-2 :unknown resource 39 op:7
+12:29:19.358: All scene data cleared
+12:29:19.358: ------------------------------------------------
+12:29:19.359: [Aitum Multistream] Saved settings
+12:29:19.363: Tried to call obs_frontend_remove_event_callback with no callbacks!
+12:29:19.366: Tried to call obs_frontend_remove_event_callback with no callbacks!
+12:29:19.416: Tried to call obs_frontend_remove_event_callback with no callbacks!
+12:29:19.417: [obs-websocket] [obs_module_unload] Shutting down...
+12:29:19.417: Tried to call obs_frontend_remove_event_callback with no callbacks!
+12:29:19.417: [obs-websocket] [obs_module_unload] Finished shutting down.
+12:29:19.417: [obs-backgroundremoval] plugin unloaded
+12:29:19.417: [media-playlist-source] plugin unloaded
+12:29:19.417: [linux-vkcapture] Client 1 disconnected
+12:29:19.417: [linux-vkcapture] Client 2 disconnected
+12:29:19.417: [linux-vkcapture] plugin unloaded
+12:29:19.422: [Scripting] Total detached callbacks: 0
+12:29:19.422: Freeing OBS context data
+12:29:19.422: 	2 encoder(s) were remaining
+12:29:19.443: == Profiler Results =============================
+12:29:19.443: run_program_init: 1986.03 ms
+12:29:19.443:  ┣OBSApp::AppInit: 13.869 ms
+12:29:19.443:  ┃ ┗OBSApp::InitLocale: 1.558 ms
+12:29:19.443:  ┗OBSApp::OBSInit: 1881.77 ms
+12:29:19.443:    ┣obs_startup: 1.642 ms
+12:29:19.443:    ┗OBSBasic::OBSInit: 1850.44 ms
+12:29:19.443:      ┣OBSBasic::InitBasicConfig: 1.581 ms
+12:29:19.443:      ┣OBSBasic::ResetAudio: 0.192 ms
+12:29:19.443:      ┣OBSBasic::ResetVideo: 108.242 ms
+12:29:19.443:      ┃ ┗obs_init_graphics: 105.908 ms
+12:29:19.443:      ┃   ┗shader compilation: 47.376 ms
+12:29:19.443:      ┣OBSBasic::InitOBSCallbacks: 0.005 ms
+12:29:19.443:      ┣OBSBasic::InitHotkeys: 0.027 ms
+12:29:19.443:      ┣obs_load_all_modules2: 1537.71 ms
+12:29:19.443:      ┃ ┣obs_init_module(aitum-multistream.so): 12.673 ms
+12:29:19.443:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+12:29:19.443:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+12:29:19.443:      ┃ ┣obs_init_module(decklink.so): 0.107 ms
+12:29:19.443:      ┃ ┣obs_init_module(distroav.so): 17.668 ms
+12:29:19.443:      ┃ ┣obs_init_module(frontend-tools.so): 64.958 ms
+12:29:19.443:      ┃ ┣obs_init_module(image-source.so): 0.007 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-alsa.so): 0.003 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-capture.so): 0 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-jack.so): 0.004 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-pipewire-audio.so): 0.009 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-pipewire.so): 14.279 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.003 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-v4l2.so): 0.175 ms
+12:29:19.443:      ┃ ┣obs_init_module(linux-vkcapture.so): 0.076 ms
+12:29:19.443:      ┃ ┣obs_init_module(media-playlist-source.so): 0.01 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-backgroundremoval.so): 431.386 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-browser.so): 0.066 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-ffmpeg.so): 12.082 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-filters.so): 0.027 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-libfdk.so): 0.005 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-nvenc.so): 0.123 ms
+12:29:19.443:      ┃ ┃ ┗nvenc_check: 0.11 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-outputs.so): 0.008 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-qsv11.so): 8.786 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-transitions.so): 0.016 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-vst.so): 0.003 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-webrtc.so): 0.004 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-websocket.so): 4.643 ms
+12:29:19.443:      ┃ ┣obs_init_module(obs-x264.so): 0.002 ms
+12:29:19.443:      ┃ ┣obs_init_module(rtmp-services.so): 0.758 ms
+12:29:19.443:      ┃ ┣obs_init_module(source-record.so): 0.026 ms
+12:29:19.443:      ┃ ┣obs_init_module(text-freetype2.so): 0.012 ms
+12:29:19.443:      ┃ ┗obs_init_module(vertical-canvas.so): 0.055 ms
+12:29:19.443:      ┣OBSBasic::InitService: 1.766 ms
+12:29:19.443:      ┣OBSBasic::ResetOutputs: 4.673 ms
+12:29:19.443:      ┣OBSBasic::CreateHotkeys: 0.018 ms
+12:29:19.443:      ┣OBSBasic::InitPrimitives: 0.174 ms
+12:29:19.443:      ┗OBSBasic::Load: 93.893 ms
+12:29:19.443: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.01 ms, 99th percentile=0.001 ms, 100% below 25 ms
+12:29:19.443: audio_thread(Audio): min=0.012 ms, median=0.091 ms, max=19.375 ms, 99th percentile=0.438 ms
+12:29:19.443:  ┗receive_audio: min=0.001 ms, median=0.055 ms, max=0.281 ms, 99th percentile=0.096 ms, 0.628177 calls per parent call
+12:29:19.443:    ┣buffer_audio: min=0 ms, median=0.001 ms, max=0.015 ms, 99th percentile=0.002 ms
+12:29:19.443:    ┗do_encode: min=0.033 ms, median=0.053 ms, max=0.279 ms, 99th percentile=0.092 ms
+12:29:19.443:      ┣encode(Track1): min=0.031 ms, median=0.039 ms, max=0.093 ms, 99th percentile=0.059 ms, 0.49924 calls per parent call
+12:29:19.443:      ┣send_packet: min=0 ms, median=0.002 ms, max=0.246 ms, 99th percentile=0.027 ms
+12:29:19.443:      ┗encode(Track1_vertical): min=0.039 ms, median=0.056 ms, max=0.116 ms, 99th percentile=0.084 ms, 0.50076 calls per parent call
+12:29:19.443: obs_graphics_thread(16.6667 ms): min=0.078 ms, median=0.449 ms, max=28.368 ms, 99th percentile=1.296 ms, 99.9876% below 16.667 ms
+12:29:19.443:  ┣tick_sources: min=0 ms, median=0.011 ms, max=14.618 ms, 99th percentile=0.83 ms
+12:29:19.443:  ┣output_frame: min=0.065 ms, median=0.17 ms, max=3.12 ms, 99th percentile=0.517 ms
+12:29:19.443:  ┃ ┗gs_context(video->graphics): min=0.039 ms, median=0.149 ms, max=3.117 ms, 99th percentile=0.406 ms, 1.3152 calls per parent call
+12:29:19.443:  ┃   ┣render_video: min=0.007 ms, median=0.093 ms, max=2.567 ms, 99th percentile=0.363 ms
+12:29:19.443:  ┃   ┃ ┣render_main_texture: min=0.004 ms, median=0.076 ms, max=0.967 ms, 99th percentile=0.265 ms
+12:29:19.443:  ┃   ┃ ┣render_convert_texture: min=0.013 ms, median=0.021 ms, max=1.296 ms, 99th percentile=0.044 ms, 0.477998 calls per parent call
+12:29:19.443:  ┃   ┃ ┗output_gpu_encoders: min=0 ms, median=0.001 ms, max=0.022 ms, 99th percentile=0.004 ms, 0.477998 calls per parent call
+12:29:19.443:  ┃   ┗gs_flush: min=0 ms, median=0.006 ms, max=2.363 ms, 99th percentile=0.097 ms
+12:29:19.443:  ┗render_displays: min=0.002 ms, median=0.232 ms, max=28.229 ms, 99th percentile=0.451 ms
+12:29:19.443: obs_gpu_encode_thread(16.6667 ms): min=0.173 ms, median=0.667 ms, max=26.733 ms, 99th percentile=0.927 ms, 99.9604% below 16.667 ms
+12:29:19.443:  ┣gpu_encode_frame: min=0.169 ms, median=0.661 ms, max=26.724 ms, 99th percentile=0.919 ms
+12:29:19.443:  ┗send_packet: min=0 ms, median=0.003 ms, max=4.505 ms, 99th percentile=0.013 ms
+12:29:19.443: obs_gpu_encode_thread(16.6667 ms): min=0.164 ms, median=0.52 ms, max=31.866 ms, 99th percentile=0.778 ms, 99.9605% below 16.667 ms
+12:29:19.443:  ┣gpu_encode_frame: min=0.161 ms, median=0.515 ms, max=31.861 ms, 99th percentile=0.77 ms
+12:29:19.443:  ┗send_packet: min=0.001 ms, median=0.002 ms, max=0.37 ms, 99th percentile=0.007 ms
+12:29:19.443: =================================================
+12:29:19.443: == Profiler Time Between Calls ==================
+12:29:19.443: obs_hotkey_thread(25 ms): min=25.008 ms, median=25.06 ms, max=27.088 ms, 99.944% within ±2% of 25 ms (0% lower, 0.0559806% higher)
+12:29:19.443: obs_graphics_thread(16.6667 ms): min=6.743 ms, median=16.667 ms, max=28.372 ms, 99.9379% within ±2% of 16.667 ms (0.0372625% lower, 0.0248416% higher)
+12:29:19.443: obs_gpu_encode_thread(16.6667 ms): min=6.625 ms, median=16.667 ms, max=26.734 ms, 98.8114% within ±2% of 16.667 ms (0.633914% lower, 0.554675% higher)
+12:29:19.443: obs_gpu_encode_thread(16.6667 ms): min=2.23 ms, median=16.667 ms, max=31.867 ms, 98.3807% within ±2% of 16.667 ms (0.868878% lower, 0.750395% higher)
+12:29:19.443: =================================================
+12:29:19.448: Number of memory leaks: 4

@@ -1,0 +1,5 @@
+git:
+  paging:
+    colorArg: Always
+    pager: delta --dark --paging=never  -s
+
