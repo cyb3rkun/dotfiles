@@ -5,6 +5,9 @@ local config = wezterm.config_builder()
 
 return {
 	term = "wezterm",
+
+	enable_wayland=true,
+
 	initial_cols = 120,
 	initial_rows = 28,
 	default_cursor_style = "BlinkingBar",

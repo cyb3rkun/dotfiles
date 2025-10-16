@@ -30,15 +30,15 @@ return {
 					"bash",
 					"gitignore",
 					"c",
-					-- "css",
+					"css",
 					"regex",
-					-- "norg",
 					"rust",
-					-- "java",
+					"java",
+					"nix",
 				},
 
 				highlight = {
-					enable = false,
+					enable = true,
 					additional_vim_regex_highlighting = { "markdown" },
 				},
 
